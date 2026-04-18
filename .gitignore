@@ -1,0 +1,21 @@
+## Build results
+bin/
+obj/
+publish/
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+## Qoder cache
+.qoder/
+
+## OS
+Thumbs.db
+Desktop.ini
+
+## .NET
+*.pdb
